@@ -8,9 +8,12 @@ PHONE_LINE = (
 )
 
 
+ENTRY_PATH = "/output/entry.txt"
+
+
 def emit_phone_line() -> None:
-    os.makedirs("/output", exist_ok=True)
-    with open("/output/entry.txt", "w", encoding="utf-8") as handle:
+    os.makedirs(os.path.dirname(ENTRY_PATH), exist_ok=True)
+    with open(ENTRY_PATH, "w", encoding="utf-8") as handle:
         handle.write(PHONE_LINE + "\n")
     print(PHONE_LINE)
 

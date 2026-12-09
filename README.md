@@ -4,7 +4,7 @@
 [![rank](https://make.fun/badge/u-rainaaprilia-the-funniest-thing-your-phone-would-say-19233aef/herusetiawan27/phone-would-say-line/rank.svg)](https://make.fun/bounty/u-rainaaprilia-the-funniest-thing-your-phone-would-say-19233aef/leaderboard)
 [![reward](https://make.fun/badge/u-rainaaprilia-the-funniest-thing-your-phone-would-say-19233aef/herusetiawan27/phone-would-say-line/reward.svg)](https://make.fun/bounty/u-rainaaprilia-the-funniest-thing-your-phone-would-say-19233aef)
 
-Unlocked 143 times, then asked where the keys are by the hand holding it: the phone files its complaint.
+The phone's complaint, filed after 143 unlocks and one question about keys asked to the hand holding it.
 
 Execute `python3 main.py` and the line lands in `/output/entry.txt`.
 
